@@ -1,0 +1,21 @@
+/* app/components/Header.css */
+.animated-logo {
+    font-size: 28px;
+    font-weight: 700;
+    color: #c6ff4a;
+    cursor: pointer;
+    text-decoration: none;
+    display: inline-flex;
+    gap: 1px;
+}
+
+.animated-logo span {
+    display: inline-block;
+    transition: transform 0.2s ease, color 0.2s ease;
+    transition-delay: calc(var(--index) * 0.03s);
+}
+
+.animated-logo:hover span {
+    transform: scale(1.4);
+    color: #ffffff;
+}
