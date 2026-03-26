@@ -3,7 +3,7 @@ import Link from 'next/link'
 export default function AboutPage() {
   const developers = [
     {
-      name: 'Omar daaboussi ',
+      name: 'Omar aldibsawi ',
       role: 'Full Stack Developer',
       bio: 'Passionate about building innovative solutions that connect people with opportunities. Creator of Pathwise.',
       avatar: '/iwwi.png',

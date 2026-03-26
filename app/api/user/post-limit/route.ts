@@ -12,7 +12,6 @@ export async function GET() {
   }
   
   try {
-    // Get user's posts this week
     const now = new Date()
     const startOfWeek = new Date(now)
     startOfWeek.setDate(now.getDate() - now.getDay())
@@ -28,7 +27,6 @@ export async function GET() {
     const remainingPosts = Math.max(0, MAX_POSTS_PER_WEEK - postsThisWeek)
     const canPost = postsThisWeek < MAX_POSTS_PER_WEEK
     
-    // Calculate next reset date (next Monday)
     const nextResetDate = new Date(endOfWeek)
     nextResetDate.setDate(endOfWeek.getDate() + 1)
     

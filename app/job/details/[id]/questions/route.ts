@@ -1,9 +1,9 @@
+import { client } from '../../../../../sanity/lib/sanity'
 import { NextResponse } from 'next/server'
-import { client } from '../../../../../sanity/lib/sanity'  // Go up 4 levels, then into sanity/lib
 
 export async function GET(
   request: Request,
-  { params }: { params: { id: string } }
+  { params }: { params: Promise<{ id: string }> }
 ) {
   try {
     const { id } = await params
